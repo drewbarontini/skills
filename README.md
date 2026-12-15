@@ -35,6 +35,7 @@ These are **independent, portable jobs**, not a required sequence or a second so
 | Develop or evaluate authored writing | [`create-writing-spine`](create-writing-spine/) or [`review-writing`](review-writing/) | A three-claim spine or feedback without rewriting |
 | Explain an idea through analogy | [`analogy-builder`](analogy-builder/) | An analogy with structural correspondences and limits |
 | Shape or inspect a product | [`map-shape`](map-shape/), [`map-product-anatomy`](map-product-anatomy/), or [`review-coherence`](review-coherence/) | A pitch, anatomy map, or coherence findings |
+| Determine what a conversation or commitment requires of me | [`classify-engagement`](classify-engagement/) | Resolution Mode, next checkpoint, and exit condition |
 | Route work or inspect ownership | [`classify-work`](classify-work/) or [`ownership-audit`](ownership-audit/) | Work coordinates or an ownership audit |
 
 For a **context-preserving software development method** spanning framing, implementation, integration, and human review, use [Equilio Coding](https://github.com/drewbarontini/equilio-coding) instead. These portable skills can complement that method, but are not required by it. The **Notion Toolkit** remains the canonical inventory of methods and their maturity; publishing a skill here does not automatically change its Toolkit status.
@@ -54,6 +55,7 @@ For a **context-preserving software development method** spanning framing, imple
 | [`map-product-anatomy`](map-product-anatomy/) | Map a product surface, flow, or shaped feature into Anatomica, optionally breadboard its screens and interactions, and reconcile discoveries with the source pitch. |
 | [`review-coherence`](review-coherence/) | Find meaningful product drift, contradictions, and model gaps, then recommend focused corrections. |
 | [`classify-work`](classify-work/) | Give product work clear coordinates for Type, Impact, Landscape, form, and routing. |
+| [`classify-engagement`](classify-engagement/) | Classify engagement as Observe, Advance, or Resolve; identify premature disengagement and exit conditions (Candidate). |
 | [`ownership-audit`](ownership-audit/) | Audit capacity and flow, then guide approved interventions that preserve Continuous Ownership. |
 
 Each Skill contains its entrypoint, a representative example, and lightweight eval prompts and rubric. Some Skills add a focused reference when the method or taxonomy benefits from progressive disclosure.
